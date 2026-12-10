@@ -5,8 +5,9 @@
 * 10/10/2019
 * Copyright(c) 2019 PLTW to present. All rights reserved
 */
-import java.util.Scanner;
+import java.util.Scanner; 
 
+ 
 /**
  * Create an escape room game where the player must navigate
  * to the other side of the screen in the fewest steps, while
@@ -67,7 +68,32 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
-    
+
+      String input = in.nextLine().toLowerCase();
+      // inputs using scanner in order to move one square in a direction
+      if (input.equals("right") || input.equals("r")){
+        px = m;
+      } else if (input.equals("left") || input.equals("l")){
+        px = -m;
+      } else if (input.equals("up") || input.equals("u")) {
+        py = -m;
+      } else if (input.equals("down") || input.equals("d")) {
+        py = m;
+      }
+
+      // inputs using scanner jump over a space in a direction
+      else if (input.equals("jump") || input.equals("jr")) {
+        px = 2 * m;
+      } else if (input.equals("jumpleft") || input.equals("jl"))
+      {
+        px = -2 * m;
+      } else if (input.equals("jumpup") || input.equals("ju")) {
+        py = -2 * m;
+      } else if (input.equals("jumpdown") || input.equals("jd")) {
+        py = 2 * m;
+      }
+      
+
       
     }
 
