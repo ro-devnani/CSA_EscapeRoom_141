@@ -69,6 +69,11 @@ public class EscapeRoom
       /* TODO: get all the commands working */
 	  /* Your code here */
 
+      // ask the player for a command
+      System.out.print("Enter a command (type help for a list): ");
+
+      
+
       String input = in.nextLine().toLowerCase();
       // inputs using scanner in order to move one square in a direction
       if (input.equals("right") || input.equals("r")){
@@ -82,7 +87,7 @@ public class EscapeRoom
       }
 
       // inputs using scanner jump over a space in a direction
-      else if (input.equals("jump") || input.equals("jr")) {
+        else if (input.equals("jump") || input.equals("jr")) {
         px = 2 * m;
       } else if (input.equals("jumpleft") || input.equals("jl"))
       {
@@ -92,10 +97,12 @@ public class EscapeRoom
       } else if (input.equals("jumpdown") || input.equals("jd")) {
         py = 2 * m;
       }
-      
-
-      
-    }
+    
+        else if (input.equals("help") || input.equals("?")) {
+        System.out.println("right (r), left (l), up (u), down (d)");
+        System.out.println("jump (jr), jumpleft (jl), jumpup (ju), jumpdown (jd)");
+        System.out.println("pickup (p), replay, help (?), quit (q)");
+      }
 
   
 

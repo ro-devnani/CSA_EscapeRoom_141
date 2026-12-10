@@ -7,12 +7,12 @@ done
 - got starter code
 - move 1 space
 - jump over a space
+- help msg
 
 todo 
 - spring trap 
 - pick up prize 
-- bad command = lose points 
-- help msg 
+- bad command = lose points  
 - quit 
 - replay 
 * only need 7 of these so maybe skip 2
