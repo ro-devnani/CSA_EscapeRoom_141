@@ -67,7 +67,7 @@ public class EscapeRoom
     while (play)
     {
       /* TODO: get all the commands working */
-	  /* Your code here */
+	    /* Your code here */
 
       // ask the player for a command
       System.out.print("Enter a command (type help for a list): ");
@@ -75,6 +75,8 @@ public class EscapeRoom
       
 
       String input = in.nextLine().toLowerCase();
+      px = 0;
+      py = 0;
       // inputs using scanner in order to move one square in a direction
       if (input.equals("right") || input.equals("r")){
         px = m;
@@ -108,7 +110,7 @@ public class EscapeRoom
         score += game.pickupPrize();
 
       // quit game by ending while True loop
-      } else if (input.equals("pickup") || input.equals("p")) {
+      } else if (input.equals("quit") || input.equals("q")) {
         play = false;
 
       // replay game and show steps and reset the board
@@ -126,18 +128,17 @@ public class EscapeRoom
      // if the player chose a move or jump, check for a trap, then move
       if (px != 0 || py != 0)
       {
-        if (game.isTrap(px, py))
+        if (game.isTrap(px, py))  
         {
           score += game.springTrap(px, py);
         }
         score += game.movePlayer(px, py);
       }
-  
+    }
 
     score += game.endGame();
-
     System.out.println("score=" + score);
-    System.out.println("steps=" + game.getSteps());}
+    System.out.println("steps=" + game.getSteps());
   }
 }
 
