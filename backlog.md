@@ -5,11 +5,10 @@ switch driver every task
 
 done
 - got starter code
+- move 1 space
+- jump over a space
 
-todo
-- keep score 
-- move 1 space 
-- jump over a space 
+todo 
 - spring trap 
 - pick up prize 
 - bad command = lose points 
