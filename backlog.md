@@ -8,12 +8,14 @@ done
 - move 1 space
 - jump over a space
 - help msg
+- quit
+- pick up prize
+
+
 
 todo 
 - spring trap 
-- pick up prize 
 - bad command = lose points  
-- quit 
 - replay 
 * only need 7 of these so maybe skip 2
 

@@ -102,14 +102,21 @@ public class EscapeRoom
         System.out.println("right (r), left (l), up (u), down (d)");
         System.out.println("jump (jr), jumpleft (jl), jumpup (ju), jumpdown (jd)");
         System.out.println("pickup (p), replay, help (?), quit (q)");
-      }
+      
+      // allow players to pick up prise if there is any using GameGUI method
+      } else if (input.equals("pickup") || input.equals("p")) {
+        score += game.pickupPrize();
 
+      // quit game by ending while True loop
+      } else if (input.equals("pickup") || input.equals("p")) {
+        play = false;
+      }
   
 
     score += game.endGame();
 
     System.out.println("score=" + score);
-    System.out.println("steps=" + game.getSteps());
+    System.out.println("steps=" + game.getSteps());}
   }
 }
 
