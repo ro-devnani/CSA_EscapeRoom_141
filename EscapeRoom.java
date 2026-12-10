@@ -110,6 +110,11 @@ public class EscapeRoom
       // quit game by ending while True loop
       } else if (input.equals("pickup") || input.equals("p")) {
         play = false;
+
+      // replay game and show steps and reset the board
+      } else if (input.equals("replay")) {
+        System.out.println("steps=" + game.getSteps());
+        score += game.replay();
       }
   
 

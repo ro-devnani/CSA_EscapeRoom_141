@@ -10,13 +10,13 @@ done
 - help msg
 - quit
 - pick up prize
+- replay
 
 
 
 todo 
 - spring trap 
 - bad command = lose points  
-- replay 
 * only need 7 of these so maybe skip 2
 
 milestones.     est time.     real time. 
