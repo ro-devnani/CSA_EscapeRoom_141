@@ -11,22 +11,23 @@ done
 - quit
 - pick up prize
 - replay
-
+- check trap
+- bad command = lose points
 
 
 todo 
-- spring trap 
-- bad command = lose points  
-* only need 7 of these so maybe skip 2
-
-milestones.     est time.     real time. 
-
-
-later
 - screenshots
 - comments in code
 - slides
 - answer the 2 questions at the end
+
+
+milestones.     est time.     real time. 
+- Create backlog/plan; 10 min; 15 min
+- Finish Movement; 5 min; 20 min
+- Add basic functionality (help, quit, replay); 15 min; 5 min
+- Add scoring extras (trap, bad command) 30 min; 20 min
+
 
 maybe if time
 - more prizes

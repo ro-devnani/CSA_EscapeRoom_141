@@ -116,6 +116,22 @@ public class EscapeRoom
         System.out.println("steps=" + game.getSteps());
         score += game.replay();
       }
+
+       else
+      {
+        System.out.println("Invalid command. Type help for a list.");
+        score -= 30;
+      }
+
+     // if the player chose a move or jump, check for a trap, then move
+      if (px != 0 || py != 0)
+      {
+        if (game.isTrap(px, py))
+        {
+          score += game.springTrap(px, py);
+        }
+        score += game.movePlayer(px, py);
+      }
   
 
     score += game.endGame();
