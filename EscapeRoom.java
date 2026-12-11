@@ -58,17 +58,11 @@ public class EscapeRoom
     int score = 0;
 
     Scanner in = new Scanner(System.in);
-    String[] validCommands = { "right", "left", "up", "down", "r", "l", "u", "d",
-    "jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
-    "pickup", "p", "quit", "q", "replay", "help", "?"};
   
     // set up game
     boolean play = true;
     while (play)
     {
-      /* TODO: get all the commands working */
-	    /* Your code here */
-
       // ask the player for a command
       System.out.print("Enter a command (type help for a list): ");
 
@@ -135,6 +129,7 @@ public class EscapeRoom
         score += game.movePlayer(px, py);
       }
     }
+    in.close();
 
     score += game.endGame();
     System.out.println("score=" + score);

@@ -8,6 +8,9 @@ import java.util.Scanner;
 
  public class UserInput
 {
+    // one shared Scanner for System.in (never closed, since closing it closes System.in)
+    private static final Scanner SCANNER = new Scanner(System.in);
+
     /**
      * Verifies that one of the string array provided as an argument will be
      * returned. 
@@ -45,8 +48,7 @@ import java.util.Scanner;
     
     public static String getLine()
     {
-        Scanner s = new Scanner(System.in);
-        return s.nextLine();
+        return SCANNER.nextLine();
     }
 
 
