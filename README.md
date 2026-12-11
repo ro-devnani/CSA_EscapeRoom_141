@@ -1,4 +1,17 @@
-# backlog
+# Escape Room - Alex + Rohan
+
+## Screenshots
+
+![Starting board](screenshot1.png)
+
+
+![Player moving through the room](screenshot2.png)
+
+
+![Console commands](screenshot3.png)
+
+
+## Backlog
 
 alex + rohan pair programming
 switch driver every task
