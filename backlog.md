@@ -33,3 +33,18 @@ maybe if time
 - more prizes
 - timer?? idk
 
+what alex did: 
+- setup + backlog planning
+- starter code
+- move 1 space
+- jump over a space
+- screenshots
+*coding done on rohan's computer - pair programming
+
+what rohan did: 
+- help msg
+- quit
+- pick up prize
+- replay
+- check trap
+- bad command = lose points
