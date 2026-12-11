@@ -1,5 +1,8 @@
 # Escape Room - Alex + Rohan
 
+## Video
+https://drive.google.com/file/d/1Z80vIeRxMsfPARAVXMfW60KNTG7xYMGN/view?usp=sharing
+
 ## Screenshots
 
 ![Starting board](screenshot1.png)
